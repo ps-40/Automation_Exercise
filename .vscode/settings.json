@@ -1,0 +1,8 @@
+{
+  "cucumberautocomplete.steps": [
+    "step_definitions/web/*.steps.ts",
+    "step_definitions/api/*.steps.ts"
+  ],
+  "cucumberautocomplete.strictGherkinCompletion": false,
+  "cucumberautocomplete.smartSnippets": true
+}
